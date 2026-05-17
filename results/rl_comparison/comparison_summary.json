@@ -1,0 +1,34 @@
+{
+  "Q-Learning": {
+    "algorithm": "Q-Learning",
+    "final_reward": -2653.1539999999995,
+    "final_avg_waiting_time": 29.229,
+    "final_queue_length": 29.891199999999998,
+    "final_throughput": 2200.0,
+    "convergence_episode": 1
+  },
+  "SARSA": {
+    "algorithm": "SARSA",
+    "final_reward": -2629.2859999999996,
+    "final_avg_waiting_time": 28.913999999999998,
+    "final_queue_length": 29.730799999999995,
+    "final_throughput": 2200.0,
+    "convergence_episode": 79
+  },
+  "DQN": {
+    "algorithm": "DQN",
+    "final_reward": -1948.6139999999996,
+    "final_avg_waiting_time": 24.327,
+    "final_queue_length": 16.129199999999997,
+    "final_throughput": 1929.72,
+    "convergence_episode": 1
+  },
+  "Double DQN": {
+    "algorithm": "Double DQN",
+    "final_reward": -1959.0379999999996,
+    "final_avg_waiting_time": 24.372,
+    "final_queue_length": 16.408,
+    "final_throughput": 1934.7,
+    "convergence_episode": 1
+  }
+}
